@@ -1,6 +1,4 @@
 ### DocTypes
-------------
-
-* #### Chat Room
-* #### Chat Message
-* #### Chat User
+* Chat Room
+    * Chat Room User
+* Chat Message
