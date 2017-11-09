@@ -1,1 +1,4 @@
-Welcome to the frappe-noob wiki!
+API
+```python
+>>> frappe.get_meta('User')
+```
