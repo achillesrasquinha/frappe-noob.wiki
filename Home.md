@@ -1,4 +1,6 @@
-API
+### API Reference
+#### DocType
+
 ```python
->>> frappe.get_meta('User')
+>>> doc = frappe.get_doc('User', frappe.session.user)
 ```
