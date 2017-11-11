@@ -12,6 +12,16 @@ To create a new **DocType**, head over to your desk and create a DocType as foll
 
 ![](http://g.recordit.co/AY6CWagTDH.gif)
 
+<p align="justify">
+     A DocType is created within a Python module (you could create it within a default module - as long as it fits the domain) or create a module of your own. On clicking `Save`, head over to project folder and you'll see the following:
+</p>
+
+```console
+
+```
+
+
+
 
 
 ```python
