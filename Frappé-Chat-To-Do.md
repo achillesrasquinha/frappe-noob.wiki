@@ -6,5 +6,5 @@
 #### Long Term Goals
 - [ ] Hub to Hub Chat
 
-#### Bogs (Yes, Bogs!)
+#### Bogz (Yes, Bogz!)
 - [ ] frappe.api sends empty JS Object (even when you return arrays).
