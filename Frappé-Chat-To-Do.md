@@ -1,7 +1,7 @@
 ### To Do
-### Short Term Fixes
+#### Short Term Fixes
 - [ ] Throttling for 10 seconds. Could do better?
 - [ ] Already created room on "New Message", just open the chat window.
 
-### Long Term Goals
+#### Long Term Goals
 - [ ] Hub to Hub Chat
