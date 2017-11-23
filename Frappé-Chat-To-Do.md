@@ -7,4 +7,4 @@
 - [ ] Hub to Hub Chat
 
 #### Bogz (Yes, Bogz!)
-- [ ] frappe.api sends empty JS Object (even when you return arrays).
+- [ ] frappe.api sends empty JS Object (even when you return empty arrays).
