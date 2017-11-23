@@ -1,2 +1,3 @@
 ### To Do
-- [ ] Throttling
+- [ ] Throttling for 10 seconds. Could do better?
+- [ ] Already created room on "New Message", just open the chat window.
