@@ -1,10 +1,10 @@
-### Table of Contents
+## Table of Contents
 * [Developer Guide](#developer-guide)
 	* [Client-Side Scripting](#client-side-scripting)
 
-#### Developer Guide
+### Developer Guide
 #### Client-Side Scripting
-#### Chat Profile Create
+##### Chat Profile Create
 
 Creates a `Chat Profile` for the current logged in user.
 
