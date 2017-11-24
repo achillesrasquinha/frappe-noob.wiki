@@ -5,8 +5,7 @@
 ### Developer Guide
 * #### Client-Side Scripting
   * ##### Chat Profile
-    * ##### Create
-
+##### Create
 Creates a `Chat Profile` for the current logged in user.
 
 | URL | Requires Auth |
