@@ -4,7 +4,8 @@
 
 ### Developer Guide
 #### Client-Side Scripting
-##### Chat Profile Create
+##### Chat Profile
+##### Create
 
 Creates a `Chat Profile` for the current logged in user.
 
@@ -38,3 +39,4 @@ frappe.chat.profile.create(["status", "chat_background"], (profile) => {
 	// do something with "profile".
 })
 ```
+
