@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 * [Developer Guide](#developer-guide)
   * [Client-Side Scripting](#client-side-scripting)
     * [Chat Profile](#chat-profile)  
@@ -23,11 +23,12 @@ Payload
 | `fields`     | `"status"`    | No         | `null`  | The fields need to be retrieved. By default, retrieves all fields.
 
 ```js
-frappe.chat.profile.create(null, (profile) => {
-	// do something with "profile".
+frappe.chat.profile.create((profile) => {
+	// do something with "profile"
 })
 ```
-The first argument is a list `fields` you require to retrieve after the said `Chat Profile` has been created (defaults to `null` which retrieves you all fields).
+
+Retrieve optional fields you require by passing them as the very first parameter (a single `field` or a list of 'em).
 For instance, let's retrieve the `status` of the user.
 ```js
 frappe.chat.profile.create("status", (profile) => {
