@@ -1,5 +1,3 @@
-### Frappé Chat
-
 ### Table of Contents
 * [Developer Guide](#developer-guide)
 	* [Client-Side Scripting](#client-side-scripting)
