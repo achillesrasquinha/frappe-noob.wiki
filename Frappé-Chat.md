@@ -1,6 +1,7 @@
 ## Table of Contents
 * [Developer Guide](#developer-guide)
-	* [Client-Side Scripting](#client-side-scripting)
+  * [Client-Side Scripting](#client-side-scripting)
+    * [Chat Profile](#chat-profile)         
 
 ### Developer Guide
 * #### Client-Side Scripting
