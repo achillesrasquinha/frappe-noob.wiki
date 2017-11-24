@@ -3,9 +3,9 @@
 	* [Client-Side Scripting](#client-side-scripting)
 
 ### Developer Guide
-#### Client-Side Scripting
-##### Chat Profile
-* ##### Create
+* #### Client-Side Scripting
+  * ##### Chat Profile
+    * ##### Create
 
 Creates a `Chat Profile` for the current logged in user.
 
