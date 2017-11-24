@@ -15,6 +15,7 @@ Creates a `Chat Profile` for the current logged in user.
 `/api/method/frappe.chat.doctype.chat_profile.chat_profile.create` | yes
 
 Payload
+
 | Parameter    | Example       | Required   | Default | Description
 |--------------|---------------|------------|---------|------------
 | `user`       | `foo@bar.com` | Yes        |         | The email of the session user.
