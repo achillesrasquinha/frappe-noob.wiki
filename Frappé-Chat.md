@@ -6,7 +6,9 @@
 
 ### Developer Guide
 * #### Client-Side Scripting
+
 * ##### Chat Profile
+---
 * ###### Create
 Creates a `Chat Profile` for the current logged in user.
 
@@ -43,6 +45,7 @@ frappe.chat.profile.create(["status", "chat_background"], (profile) => {
 ```
 
 * ##### Chat Room
+---
 * ###### Get
 Retrieves information for Chat Room(s) for the current logged in user.
 
