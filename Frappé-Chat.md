@@ -98,3 +98,10 @@ frappe.chat.room.get("CR00001", ["room_name", "type"], (rooms) => {
 })
 ```
 
+* ###### Subscribe
+Subscribe to a chat room to listen to continuous updates.
+```js
+frappe.chat.room.subscribe("CR00001")
+// ...or a list of 'em
+frappe.chat.room.subscribe(["CR00001", "CR000002"])
+```
