@@ -1,7 +1,7 @@
 ### Table of Contents
 * [Developer Guide](#developer-guide)
   * [Client-Side Scripting](#client-side-scripting)
-    * [DocTypes]
+    * [DocTypes]()
       * [Chat Profile](#chat-profile)
       * [Chat Room](#chat-room)
     * [Chat Component](#chat-component)
