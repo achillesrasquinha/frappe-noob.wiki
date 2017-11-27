@@ -49,6 +49,14 @@ frappe.chat.profile.create(["status", "chat_background"], (profile) => {
 	// do something with "profile".
 })
 ```
+
+* ###### Update
+Update the `Chat Profile` of a user.
+```js
+const update = { status: "Offline" }
+frappe.chat.profile.update(frappe.session.user, update)
+```
+
 * ###### On Update
 Receives subscribed `Chat Profile` updates for the current logged in user.
 
