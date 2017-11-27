@@ -89,11 +89,11 @@ frappe.chat.room.get(["CR00001", "CR00002"]).then(rooms => {
 The second argument is are `field`(s) you require to retrieve after the said `Chat Profile` has been created (defaults to `null` which retrieves you all fields).
 For instance, let's retrieve the `avatar` of all Chat Rooms.
 ```js
-frappe.chat.room.create(null, "avatar", (rooms) => {
+frappe.chat.room.get(null, "avatar", (rooms) => {
 	// do something with "room(s)".
 })
 // ...or a list of 'em
-frappe.chat.room.create("CR00001", ["room_name", "type"], (rooms) => {
+frappe.chat.room.get("CR00001", ["room_name", "type"], (rooms) => {
 	// do something with "room(s)".
 })
 ```
