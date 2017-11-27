@@ -1,7 +1,7 @@
 ### Table of Contents
 * [Developer Guide](#developer-guide)
   * [Client-Side Scripting](#client-side-scripting)
-    * [Chat Profile](#chat-profile)  
+    * [Chat Profile](#chat-profile)
     * [Chat Room](#chat-room)       
 
 ### Developer Guide
@@ -45,6 +45,15 @@ Or a list of 'em.
 ```js
 frappe.chat.profile.create(["status", "chat_background"], (profile) => {
 	// do something with "profile".
+})
+```
+* ###### On Update
+Receives subscribed `Chat Profile` updates for the current logged in user.
+
+```js
+frappe.chat.profile.on.update((user, update) => {
+        // user   -> name of the user
+        // update -> field, value pair that has been updated
 })
 ```
 
