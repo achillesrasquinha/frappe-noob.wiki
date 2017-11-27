@@ -2,7 +2,8 @@
 * [Developer Guide](#developer-guide)
   * [Client-Side Scripting](#client-side-scripting)
     * [Chat Profile](#chat-profile)
-    * [Chat Room](#chat-room)       
+    * [Chat Room](#chat-room)
+    * [Chat Component](#chat-component)
 
 ### Developer Guide
 * #### Client-Side Scripting
@@ -114,3 +115,5 @@ frappe.chat.room.subscribe("CR00001")
 // ...or a list of 'em
 frappe.chat.room.subscribe(["CR00001", "CR000002"])
 ```
+
+#### Chat Component
