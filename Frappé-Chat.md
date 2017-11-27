@@ -28,7 +28,7 @@ Payload
 frappe.chat.profile.create((profile) => {
 	// do something with "profile"
 })
-// OR
+// OR as a Promise
 frappe.chat.profile.create().then(profile => {
 	// do something with "profile"
 })
