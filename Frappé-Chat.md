@@ -22,13 +22,13 @@ Payload
 |--------------|---------------|------------|---------|------------
 | `user`       | `foo@bar.com` | Yes        |         | The email of the session user.
 | `exists_ok ` | `true`	       | No         | `false` | throws an error if `Chat Profile` already exists.
-| `fields`     | `"status"`    | No         | `null`  | The fields need to be retrieved. By default, retrieves all fields.
+| `fields`     | `"status"`    | No         | `null`  | The field(s) need to be retrieved. By default, retrieves all fields.
 
 ```js
 frappe.chat.profile.create((profile) => {
 	// do something with "profile"
 })
-// OR as a Promise
+// ...or as a Promise
 frappe.chat.profile.create().then(profile => {
 	// do something with "profile"
 })
@@ -62,27 +62,39 @@ Payload
 | Parameter    | Example       | Required   | Default | Description
 |--------------|---------------|------------|---------|------------
 | `user`       | `foo@bar.com` | Yes        |         | The email of the session user.
-| `names`      | [`CR00001`]   | No         | `null`  | List of Chat Room names to retrieve information about.
-| `fields`     | [`"status"`]  | No         | `null`  | The fields need to be retrieved for each Chat Room retrieved. By default, retrieves all fields.
+| `names`      | `CR00001`     | No         | `null`  | Name/List of Chat Rooms to retrieve information about.
+| `fields`     | `"room_name"` | No         | `null`  | The field(s) need to be retrieved for each Chat Room retrieved. By default, retrieves all fields.
 
 ```js
 frappe.chat.room.get((rooms) => {
 	// do something with "rooms".
 })
+// ...or as a Promise
+frappe.chat.room.get().then(rooms => {
+	// do something with "room(s)"
+})
 ```
-The first argument is a list `names` you require to retrieve after the said `Chat Profile` has been created (defaults to `null` which retrieves you all fields).
+The first argument is are `name`(s) you require to retrieve after the said `Chat Profile` has been created (defaults to `null` which retrieves you all fields).
 For instance, let's retrieve the information for the room `CR00001`.
 ```js
-frappe.chat.room.get(["CR00001"], (room) => {
-	// do something with "room".
+frappe.chat.room.get("CR00001").then(room => {
+	// do something with "room"
+})
+// ...or a list of 'em
+frappe.chat.room.get(["CR00001", "CR00002"]).then(rooms => {
+	// do something with "rooms"
 })
 ```
 
-The second argument is a list `fields` you require to retrieve after the said `Chat Profile` has been created (defaults to `null` which retrieves you all fields).
-For instance, let's retrieve the `status` of the user.
+The second argument is are `field`(s) you require to retrieve after the said `Chat Profile` has been created (defaults to `null` which retrieves you all fields).
+For instance, let's retrieve the `avatar` of all Chat Rooms.
 ```js
-frappe.chat.room.create(null, ["avatar"], (profile) => {
-	// do something with "profile".
+frappe.chat.room.create(null, "avatar", (rooms) => {
+	// do something with "room(s)".
+})
+// ...or a list of 'em
+frappe.chat.room.create("CR00001", ["room_name", "type"], (rooms) => {
+	// do something with "room(s)".
 })
 ```
 
