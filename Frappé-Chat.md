@@ -28,6 +28,10 @@ Payload
 frappe.chat.profile.create((profile) => {
 	// do something with "profile"
 })
+// OR
+frappe.chat.profile.create().then(profile => {
+	// do something with "profile"
+})
 ```
 
 Retrieve optional fields you require by passing them as the very first parameter (a single `field` or a list of 'em).
