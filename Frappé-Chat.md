@@ -1,6 +1,4 @@
-<div align="justify">
-   To create a new Chat Object, simply:
-</div>
+To create a new Chat Object, simply:
 
 ```js
 const chat = new frappe.Chat();
