@@ -6,6 +6,7 @@
 const chat = new frappe.Chat();
 chat.render();
 ```
+
 This then goes ahead and renders a popper component onto your screen. Frappé Chat also comes with a page view that can be rendered as follows.
 
 ```js
