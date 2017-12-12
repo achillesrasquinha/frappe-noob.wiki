@@ -1,3 +1,18 @@
+<div align="justify">
+   To create a new Chat Object, simply:
+</div>
+
+```js
+const chat = new frappe.Chat();
+chat.render();
+```
+This then goes ahead and renders a popper component onto your screen. Frappé Chat also comes with a page view that can be rendered as follows.
+
+```js
+const chat = new frappe.Chat({ layout: frappe.Chat.Layout.PAGE });
+chat.render();
+```
+
 ### Table of Contents
 * [Developer Guide](#developer-guide)
   * [Client-Side Scripting](#client-side-scripting)
