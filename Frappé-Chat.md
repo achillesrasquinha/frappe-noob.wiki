@@ -1,11 +1,11 @@
-To create a new Chat Object, simply:
+To create a new Frappeé Chat Object, simply:
 
 ```js
-const chat = new frappe.Chat();
+const chat = new frappe.Chat(); // appends to "body"
 chat.render();
 ```
 
-This then goes ahead and renders a popper component onto your screen. Frappé Chat also comes with a page view that can be rendered as follows.
+This then goes ahead and renders a `frappe.Chat.Widget.Popper` component onto your screen. Frappé Chat also comes with a page view that can be rendered as follows.
 
 ```js
 const chat = new frappe.Chat({ layout: frappe.Chat.Layout.PAGE });
