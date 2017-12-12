@@ -23,6 +23,7 @@ chat.render();
       * [Chat Profile](#chat-profile)
       * [Chat Room](#chat-room)
     * [Chat Component](#chat-component)
+    * [Frappé Utilities](#frappe-utilities)
 
 ### Developer Guide
 * #### Client-Side Scripting
@@ -144,3 +145,9 @@ frappe.chat.room.subscribe(["CR00001", "CR000002"])
 ```
 
 #### Chat Component
+
+#### Frappé Utilities
+
+```js
+frappe._.fuzzy_search(query, dataset, options)
+```
